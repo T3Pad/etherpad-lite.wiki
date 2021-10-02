@@ -23,7 +23,7 @@ In the Etherpad Universe, we have lots of plugins available and it is often hard
 
 Some plugins have an "All rights reserved" or "no License" or proprietary or another incompatible License to AGPL3/GPL3/GPL2/LGPL3 and therefore can't be used properly in an existing Open Source Project.
 
-* ep_allmende (All Rights Reserved!)
+* ep_allmende (No License - All Rights Reserved!)
   - https://www.npmjs.com/package/ep_allmende 
   - https://framagit.org/almereyda/ep_allmende
 
