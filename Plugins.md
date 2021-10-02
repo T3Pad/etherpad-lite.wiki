@@ -4,29 +4,29 @@ Go to ->> [Home](https://github.com/T3Pad/etherpad-lite/wiki/Home) | [Index](htt
 
 In the Etherpad Universe, we have lots of plugins available and it is often hard to figure out which one still gets maintained, which hang up the etherpad, which have absolute paths and won't work on subdirectories, and and and ... Here we try to list those we can recommend and also those which might break your complete installation.
 
-## Basic Install
+## Basic Etherpad-Lite Install
 
 * Plugin
 * Plugin
 
-## Recommended Plugins
+## Recommended Etherpad-Lite Plugins
 
 * Plugin
 * Plugin
 
-## Working Plugins
+## Working Etherpad-Lite Plugins
 
 * Plugin
 * Plugin
 
-## Incompatible License
+## Etherpad-Lite Plugins with Incompatible License
 
 Some plugins have an "All rights reserved" or "no License" or proprietary or another incompatible License to AGPL3/GPL3/GPL2/LGPL3 and therefore can't be used properly in an existing Open Source Project.
 
 * Plugin
 * Plugin
 
-## Plugins -> 404 Error
+## Etherpad-Lite Plugins -> 404 Error
 Plugins where their git repository is causing a 404 and might not load or hang up your site 
 
 * https://github.com/Melody-wu/ep_dividing_line - 404
@@ -37,15 +37,18 @@ Plugins where their git repository is causing a 404 and might not load or hang u
 * https://www.npmjs.com/package/ep_dividing_line - 404
 * https://github.com/JohnMcLear/ep_imageconvert - 404 - hanging up the complete site!
 
-## Plugins -> empty repository
+## Etherpad-Lite Plugins -> empty repository
 Plugins where their git repository is showing an empty repository and might not load or hang up your site 
 
 * https://github.com/Melody-wu/ep_ice_font_color - This repository is empty.
 * https://github.com/Melody-wu/ep_ice_font_size - This repository is empty.
 * https://github.com/Melody-wu/ep_ice_headings - This repository is empty
 
-## Outdated -> Unmaintained
+## Outdated Etherpad-Lite Plugins -> Unmaintained Etherpad-Lite Plugins
 https://www.npmjs.com/package/ep_adminpads
+
+
+## Important Note
 
 This list is not a complete list and will be maintained according to our and your findings. You can submit your issues also in Thai, Burmese, Swahili, French, English, German, Chinese Trad, and Chinese Simple. And if you can speak and write another language here not listed feel free to add your comments too as we don't like to exclude qualified feedback only because it is not available in proper English!
 
