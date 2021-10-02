@@ -17,7 +17,9 @@ Assuming that you have created already a folder, user and group called "etherpad
 1. `su etherpad`
 1. `git clone --branch master git://github.com/ether/etherpad-lite.git`
 1. `src/bin/installDeps.sh` (not needed when you start with `src/bin/run.sh`)
-1. `src/bin/run.sh`
+1. `src/bin/run.sh` (You shouldn't start Etherpad as root!)
+   - Please type 'Etherpad rocks my socks' (or restart with the '--root'
+argument) if you still want to start it as root:
 
 ## C. Basic Etherpad-Lite Install
 
