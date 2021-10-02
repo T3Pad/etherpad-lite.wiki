@@ -2,7 +2,7 @@
 ![T3Pad - the Etherpad for Education and Communities](https://avatars.githubusercontent.com/u/91770215?s=200&v=4)
 ###  The etherpad-lite for education and communities
 
-Go to ->> [Index](https://github.com/T3Pad/etherpad-lite/wiki/Home#Plugins) - 
+Go to ->> [Index](https://github.com/T3Pad/etherpad-lite/wiki/Home#Index) - [Plugins](https://github.com/T3Pad/etherpad-lite/wiki/Plugins)
 
 We are living in a multicultural community and we all know how to use Google Translate ;-) So please feel free to post issues also in your local language if you can't formulate the issue in English. But please check back if the translated text by Google describes your issue correctly! Thanks
 
