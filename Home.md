@@ -4,6 +4,8 @@
 
 Go to ->> [Home](https://github.com/T3Pad/etherpad-lite/wiki/Home) | [Index](https://github.com/T3Pad/etherpad-lite/wiki/Home#Index) |  [Plugins](https://github.com/T3Pad/etherpad-lite/wiki/Plugins)
 
+## Our diverse multilingual and multicultural community
+
 We are living in a multicultural community and we all know how to use Google Translate ;-) So please feel free to post issues also in your local language if you can't formulate the issue in English. But please check back if the translated text by Google describes your issue correctly! Thanks
 
 Unfortunately, Github does no more support other languages than English and no more providing links to translate. We strongly recommend you use a Chrome Browser and let the complete pages, issues, wiki, etc. translate with Google Translate. As many of you might not be able to write down your issues in English we encourage you to write us your issues in your language. We definitely need all your feedback no matter what language it is. If we can't understand something we will get back to you. Many here in this community are able to speak, read and write many other languages than English too - If we help each other as a community nobody gets excluded because he can't write in English!
