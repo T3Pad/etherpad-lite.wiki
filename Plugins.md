@@ -23,29 +23,44 @@ In the Etherpad Universe, we have lots of plugins available and it is often hard
 
 Some plugins have an "All rights reserved" or "no License" or proprietary or another incompatible License to AGPL3/GPL3/GPL2/LGPL3 and therefore can't be used properly in an existing Open Source Project.
 
-* Plugin
+* ep_allmende (All Rights Reserved!)
+  - https://www.npmjs.com/package/ep_allmende 
+  - https://framagit.org/almereyda/ep_allmende
+
 * Plugin
 
 ## Etherpad-Lite Plugins -> 404 Error
+
 Plugins where their git repository is causing a 404 and might not load or hang up your site 
 
-* https://github.com/Melody-wu/ep_dividing_line - 404
-* https://github.com/Melody-wu/ep_ice_hyperlinks - 404
-* https://github.com/Melody-wu/ep_ice_image_upload - 404
-* https://github.com/Melody-wu/ep_ice_insert - 404
-* https://github.com/Melody-wu/ep_ice_tables - 404
-* https://www.npmjs.com/package/ep_dividing_line - 404
-* https://github.com/JohnMcLear/ep_imageconvert - 404 - hanging up the complete site!
+* ep_dividing_line
+  - https://www.npmjs.com/package/ep_dividing_line - 404
+  - https://github.com/Melody-wu/ep_dividing_line - 404
+* ep_ice_hyperlinks 
+  - https://github.com/Melody-wu/ep_ice_hyperlinks - 404
+* ep_ice_image_upload
+  - https://github.com/Melody-wu/ep_ice_image_upload - 404
+* ep_ice_insert
+  - https://github.com/Melody-wu/ep_ice_insert - 404
+* ep_ice_tables
+  - https://github.com/Melody-wu/ep_ice_tables - 404
+* ep_imageconvert
+  - https://github.com/JohnMcLear/ep_imageconvert - 404 - hanging up the complete site!
 
 ## Etherpad-Lite Plugins -> empty repository
 Plugins where their git repository is showing an empty repository and might not load or hang up your site 
 
-* https://github.com/Melody-wu/ep_ice_font_color - This repository is empty.
-* https://github.com/Melody-wu/ep_ice_font_size - This repository is empty.
-* https://github.com/Melody-wu/ep_ice_headings - This repository is empty
+* ep_ice_font_color
+  - https://github.com/Melody-wu/ep_ice_font_color - This repository is empty.
+* ep_ice_font_size
+  - https://github.com/Melody-wu/ep_ice_font_size - This repository is empty.
+* ep_ice_headings
+  - https://github.com/Melody-wu/ep_ice_headings - This repository is empty
 
 ## Outdated Etherpad-Lite Plugins -> Unmaintained Etherpad-Lite Plugins
-https://www.npmjs.com/package/ep_adminpads
+
+* ep_adminpads
+  - https://www.npmjs.com/package/ep_adminpads
 
 
 ## Important Note
