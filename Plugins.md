@@ -3,7 +3,12 @@
 Go to ->> [Home](https://github.com/T3Pad/etherpad-lite/wiki/Home) | [Index](https://github.com/T3Pad/etherpad-lite/wiki/Home#Index) |  [Plugins](https://github.com/T3Pad/etherpad-lite/wiki/Plugins)
 
 In the Etherpad Universe, we have lots of plugins available and it is often hard to figure out which one still gets maintained, which hang up the etherpad, which have absolute paths and won't work on subdirectories, and and and ... Here we try to list those we can recommend and also those which might break your complete installation.
+
+## Basic Install
+
 ## Recommended Plugins
+
+## Working Plugins
 
 ## Plugins -> 404 Error
 Plugins where their git repository is causing a 404 and might not load or hang up your site 
