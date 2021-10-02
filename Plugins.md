@@ -6,9 +6,25 @@ In the Etherpad Universe, we have lots of plugins available and it is often hard
 
 ## Basic Install
 
+* Plugin
+* Plugin
+
 ## Recommended Plugins
 
+* Plugin
+* Plugin
+
 ## Working Plugins
+
+* Plugin
+* Plugin
+
+## Incompatible License
+
+Some plugins have an "All rights reserved" or "no License" or proprietary or another incompatible License to AGPL3/GPL3/GPL2/LGPL3 and therefore can't be used properly in an existing Open Source Project.
+
+* Plugin
+* Plugin
 
 ## Plugins -> 404 Error
 Plugins where their git repository is causing a 404 and might not load or hang up your site 
