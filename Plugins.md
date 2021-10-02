@@ -4,22 +4,37 @@ Go to ->> [Home](https://github.com/T3Pad/etherpad-lite/wiki/Home) | [Index](htt
 
 In the Etherpad Universe, we have lots of plugins available and it is often hard to figure out which one still gets maintained, which hang up the etherpad, which have absolute paths and won't work on subdirectories, and and and ... Here we try to list those we can recommend and also those which might break your complete installation.
 
-## Basic Etherpad-Lite Install
+## A. Preparation for the Etherpad-Lite Installation
+1. Load NPM 14.x `curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -`
+1. Install Nodejs `sudo apt install -y nodejs`
+1. Create a folder `mkdir /opt/etherpad`
+1. Create a user `
+
+## B. Installation of Etherpad-Lite and its Plugins
+Assuming that you have created already a folder, user and group called "etherpad" who owns all etherpad folders and files.
+
+1. `cd /opt/etherpad`
+1. `su etherpad`
+1. `git clone --branch master git://github.com/ether/etherpad-lite.git`
+1. `src/bin/installDeps.sh` (not needed when you start with `src/bin/run.sh`)
+1. `src/bin/run.sh`
+
+## C. Basic Etherpad-Lite Install
 
 * Plugin
 * Plugin
 
-## Recommended Etherpad-Lite Plugins
+## D. Recommended Etherpad-Lite Plugins
 
 * Plugin
 * Plugin
 
-## Working Etherpad-Lite Plugins
+## E. Working Etherpad-Lite Plugins
 
 * Plugin
 * Plugin
 
-## Etherpad-Lite Plugins with Incompatible License
+## F. Etherpad-Lite Plugins with Incompatible License
 
 Some plugins have an "All rights reserved" or "no License" or proprietary or another incompatible License to AGPL3/GPL3/GPL2/LGPL3 and therefore can't be used properly in an existing Open Source Project.
 
@@ -29,7 +44,7 @@ Some plugins have an "All rights reserved" or "no License" or proprietary or ano
 
 * Plugin
 
-## Etherpad-Lite Plugins -> 404 Error
+## G. Etherpad-Lite Plugins -> 404 Error
 
 Plugins where their git repository is causing a 404 and might not load or hang up your site 
 
@@ -47,7 +62,7 @@ Plugins where their git repository is causing a 404 and might not load or hang u
 * ep_imageconvert
   - https://github.com/JohnMcLear/ep_imageconvert - 404 - hanging up the complete site!
 
-## Etherpad-Lite Plugins -> empty repository
+## H. Etherpad-Lite Plugins -> empty repository
 Plugins where their git repository is showing an empty repository and might not load or hang up your site 
 
 * ep_ice_font_color
@@ -57,11 +72,10 @@ Plugins where their git repository is showing an empty repository and might not 
 * ep_ice_headings
   - https://github.com/Melody-wu/ep_ice_headings - This repository is empty
 
-## Outdated Etherpad-Lite Plugins -> Unmaintained Etherpad-Lite Plugins
+## I. Outdated Etherpad-Lite Plugins -> Unmaintained Etherpad-Lite Plugins
 
 * ep_adminpads
   - https://www.npmjs.com/package/ep_adminpads
-
 
 ## Important Note
 
