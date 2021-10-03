@@ -1,3 +1,7 @@
+# T3Pad - Plugins for Etherpad-Lite
+
+Go to ->> [Home](https://github.com/T3Pad/etherpad-lite/wiki/Home) | [Index](https://github.com/T3Pad/etherpad-lite/wiki/Home#Index) |  [Plugins](https://github.com/T3Pad/etherpad-lite/wiki/Plugins) | [Create](https://github.com/T3Pad/etherpad-lite/wiki/Plugins-Create)
+
 Important Note: Before you get started you might want to use [development settings](https://github.com/ether/etherpad-lite/wiki/Example-Development-Settings.JSON) else your changes won't appear!
 
 
