@@ -23,17 +23,8 @@ argument) if you still want to start it as root:
 
 ## C. Basic Etherpad-Lite Install
 
-* 
-  -
-  -
-  -
-  -
-
-*  
-  -
-  -
-  -
-  -
+* adminpads2
+* aa_file_menu_toolbar
 
 ## D. Recommended Etherpad-Lite Plugins
 Run the following command in your Etherpad folder to get all of the features
@@ -90,20 +81,6 @@ Run the following command in your Etherpad folder to get all of the features
   - 
   - WebRTC based audio/video chat to Etherpad
   - https://npmjs.org/package/ep_webrtc - Try Out Link not working!
-  - 
-
-* 
-  - 
-  - 
-  - 
-  - 
-  - 
-
-*  
-  - 
-  - 
-  - 
-  - 
   - 
 
 ## F. Etherpad-Lite Plugins with Incompatible License
