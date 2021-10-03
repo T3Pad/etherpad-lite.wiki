@@ -47,49 +47,6 @@ Run the following command in your Etherpad folder to get all of the features
 * ep_markdown
 * ep_webrtc
 
-* ep_comments_page
-  - 
-  - 
-  - Adds comments on the sidebar and links them to the text. For no-skin use ep_page_view.
-  - https://npmjs.org/package/ep_comments_page - Try Out Link not working!
-  - 
-
-* ep_embedded_hyperlinks2
-  - 
-  - 
-  - Adds hyperlinks to etherpad
-  - https://npmjs.org/package/ep_embedded_hyperlinks2 - Try Out Link not working!
-  - 
-
-* ep_font_color
-  - 
-  - 
-  - Apply colors to fonts
-  - https://npmjs.org/package/ep_font_color - Try Out Link not working!
-  - 
-
-* ep_headings2
-  - 
-  - 
-  - 
-  - Adds heading support to Etherpad Lite. Includes improved support for export, i18n, etc.
-  - https://npmjs.org/package/ep_headings2 - Try Out Link not working!
-  - 
-
-* ep_markdown
-  - 
-  - 
-  - Edit and Export as Markdown in Etherpad
-  - https://npmjs.org/package/ep_markdown - Try Out Link not working!
-  - 
-
-* ep_webrtc
-  - 
-  - 
-  - WebRTC based audio/video chat to Etherpad
-  - https://npmjs.org/package/ep_webrtc - Try Out Link not working!
-  - 
-
 ## E. Working Etherpad-Lite Plugins
 
 * ep_comments_page
